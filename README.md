@@ -38,4 +38,6 @@ Depois de instalado, o app avisa quando houver versão nova: no Windows, basta r
 
 ## Aviso
 
-Projeto pessoal, oferecido como está, sem garantia. Faça cópias do seu `despesas.json` de vez em quando. O app do Windows já guarda uma cópia por dia na pasta `backups`.
+Projeto pessoal, oferecido como está, sem garantia.
+
+**Backups:** o app do Windows cria, ao lado do `despesas.json`, a pasta `backups`. Nela fica uma cópia por dia de **como os dados estavam antes da primeira alteração daquele dia**, o que permite voltar atrás se algo for apagado por engano. A última versão está sempre no próprio `despesas.json`. O app do Android não faz backups. Se o arquivo estiver no Google Drive ou no OneDrive, a nuvem também guarda versões anteriores dele.
